@@ -1,0 +1,1 @@
+Here we should have of how the algorithm works + research that was made on it
