@@ -1,1 +1,1 @@
-[Use Cases](https://github.com/zavidnyi/ohway.wiki.git)
+# @Oh Way!
