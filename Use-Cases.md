@@ -1,5 +1,3 @@
-# Use Cases
-
 - ### UC00 - Drawing a building plan
     
     User is presented with a 2D grid ( where the size of each cell is the same $1\times1\space m^2$)
